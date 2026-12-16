@@ -2,35 +2,62 @@
 
 ## Project Overview
 
-This project was developed as part of the Networking Technologies course at VIZJA University.
+An academic networking project developed at VIZJA University in January 2026.
 
-The objective is to design and simulate a network infrastructure using Cisco Packet Tracer, focusing on network connectivity, configuration and communication between devices.
+The project simulates a network infrastructure for a small training company with multiple departments, a central server room and simulated Internet access.
 
-## Technologies and Concepts
+## Network Topology
+
+![Network Topology](network-topology.png)
+
+## Technologies and Features
 
 - Cisco Packet Tracer
-- TCP/IP Networking
-- IPv4 Addressing
-- Routing and Switching
-- Network Configuration
-- Network Troubleshooting
+- VLAN segmentation (10, 20, 30, 40)
+- Inter-VLAN routing
+- Router-on-a-stick
+- IEEE 802.1Q trunking
+- DHCP configuration
+- Static routing
+- Network Address Translation (NAT)
+- IPv4 addressing and subnetting
+- Network troubleshooting
+
+## Network Devices
+
+- 2 Cisco 2911 routers
+- 1 Cisco 2960 switch
+- 6 client computers
+- 1 central server
+- 1 Internet cloud node
+
+## Testing and Verification
+
+- DHCP address allocation
+- Gateway connectivity testing
+- VLAN and trunk configuration checks
+- Router interface verification
+
+## Limitations and Future Improvements
+
+- Complete DNS configuration
+- Add access control lists (ACLs)
+- Implement dynamic routing
+- Add FTP and email services
+- Improve network redundancy
 
 ## How to Run
 
 1. Install Cisco Packet Tracer.
-2. Download the Sumer_E.pkt file from this repository.
-3. Open the file using Cisco Packet Tracer.
-4. Explore the network topology and device configurations.
-5. Test network connectivity using simulation tools.
-
-## Project Information
-
-- University: VIZJA University
-- Course: Networking Technologies
-- Year: 2026
-- Project Type: Academic Project
+2. Download Sumer_E.pkt.
+3. Open the project in Cisco Packet Tracer.
+4. Explore the network topology and configurations.
+5. Test connectivity between network devices.
 
 ## Author
 
 Emre Sumer
-Computer Science Student - Artificial Intelligence Specialization
+
+Computer Science - Artificial Intelligence
+
+VIZJA University | Expected Graduation: June 2028
